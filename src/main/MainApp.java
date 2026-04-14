@@ -7,8 +7,8 @@ import dao.AccountDAO;
 import dao.TransactionDAO;
 import dao.UserDAO;
 import model.Account;
-import model.User;
 import model.Transaction;
+import model.User;
 import service.BankService;
 import util.DBSetup;
 
