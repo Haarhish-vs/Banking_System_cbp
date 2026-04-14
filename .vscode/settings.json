@@ -1,0 +1,13 @@
+{
+  "java.project.sourcePaths": [
+    "src"
+  ],
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar"
+  ],
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMap": {
+    "java": "Set-Location '${workspaceFolder}'; New-Item -ItemType Directory -Force out | Out-Null; $sources = Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName }; javac -d out -cp \"lib/*\" $sources; if ($LASTEXITCODE -eq 0) { java -cp \"out;lib/*\" main.MainApp }"
+  }
+}
